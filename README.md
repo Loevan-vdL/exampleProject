@@ -24,12 +24,9 @@ npm install --save-dev typescript@5 @types/node @types/express tsx
 npx tsc --init
 ```
  tsc --init active "verbatimModuleSyntax": true : npm run build échoue (erreur TS1295). Le passer à false dans tsconfig.json.
+
 # installer jest pour les tests
 
-```bash
-npm install --save-dev jest ts-jest @jest/globals ts-node typescript@5
-```
-version claude 
 ```bash
 npm install --save-dev jest@30 ts-jest ts-node @jest/globals supertest@7 @types/supertest
 ```
