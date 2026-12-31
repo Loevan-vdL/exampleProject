@@ -301,6 +301,8 @@ git diff
 git add .
 git commit -m "feat: ajoute la route /ma-route"
 git push -u origin feature/ma-route
+git branch -m feature/1-example-item # renomer la branche
+git push -u origin feature/1-example-item # push la branche
 ```
 
 
