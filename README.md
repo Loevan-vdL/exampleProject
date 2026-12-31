@@ -362,3 +362,14 @@ mon-projet-ts-express/
 ├── package-lock.json
 └── tsconfig.json
 ```
+
+# Faire la pipeline github action
+
+- new project
+-kanban
+-create
+-add item to backlog
+-le bouger et créer une branche ou en attacher une
+-allez dans action, créer un workflow, commit le yml
+
+-proteger ses branches a un moment qqpart dans settings 
