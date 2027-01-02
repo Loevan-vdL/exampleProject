@@ -1,3 +1,4 @@
+// banana
 # Créer un dossier et se placer dedans
 ```bash
 mkdir mon-projet-ts-express
